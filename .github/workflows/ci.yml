@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Byte-compile all modules
+        run: python -m compileall -q .
+
+      - name: Import all pricers
+        run: |
+          python - << 'PYEOF'
+          import glob, importlib, pathlib, sys
+          sys.path.insert(0, ".")
+          failures = []
+          for f in glob.glob("swaps/*.py"):
+              name = pathlib.Path(f).stem
+              if name.startswith("__"):
+                  continue
+              try:
+                  importlib.import_module(f"swaps.{name}")
+                  print(f"OK   swaps.{name}")
+              except Exception as e:
+                  failures.append((name, e))
+                  print(f"FAIL swaps.{name}: {e}")
+          if failures:
+              raise SystemExit(1)
+          PYEOF
