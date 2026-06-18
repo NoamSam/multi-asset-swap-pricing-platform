@@ -1,5 +1,6 @@
 # Interest-Rate, FX & Multi-Asset Swap Pricing Platform
 
+[![Live demo](https://img.shields.io/badge/live%20demo-streamlit-FF4B4B?logo=streamlit)](https://multi-asset-swap-pricing-platform-we2vbgkirfdom3eq5zrkyu.streamlit.app/)
 [![CI](https://github.com/NoamSam/multi-asset-swap-pricing-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/NoamSam/multi-asset-swap-pricing-platform/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit)
@@ -8,6 +9,9 @@
 Pricing platform for **13 swap structures across 6 asset classes**, built on real market curve data (OIS, EURIBOR, SOFR, inflation, default probabilities, commodity futures) with an interactive Streamlit interface for parameter input, cash-flow visualization, and curve plotting.
 
 Each pricer implements the standard methodology for its instrument: curve loading and linear interpolation, leg projection, OIS discounting, and par-rate solving.
+
+
+> 🔗 **Live demo:** https://multi-asset-swap-pricing-platform-we2vbgkirfdom3eq5zrkyu.streamlit.app/
 
 ## Instruments covered
 
