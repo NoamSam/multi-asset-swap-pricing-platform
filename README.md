@@ -1,7 +1,7 @@
 # Interest-Rate, FX & Multi-Asset Swap Pricing Platform
 
 [![Live demo](https://img.shields.io/badge/live%20demo-streamlit-FF4B4B?logo=streamlit)](https://multi-asset-swap-pricing-platform-we2vbgkirfdom3eq5zrkyu.streamlit.app/)
-[![CI](https://github.com/NoamSam/multi-asset-swap-pricing-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/NoamSam/multi-asset-swap-pricing-platform/actions/workflows/ci.yml)
+[![CI](https://github.com/noamsamama/multi-asset-swap-pricing-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/noamsamama/multi-asset-swap-pricing-platform/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit)
 ![NumPy](https://img.shields.io/badge/NumPy-SciPy-013243?logo=numpy)
